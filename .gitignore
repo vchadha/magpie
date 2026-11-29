@@ -1,0 +1,35 @@
+# Allowlist: everything is ignored unless listed below.
+*
+!*/
+
+/target/
+/data/
+
+# Repo meta
+!/.gitignore
+!/README.md
+!/LICENSE
+!/docs/**/*.md
+
+# Rust
+!/Cargo.toml
+!/Cargo.lock
+!/rust-toolchain.toml
+!/src/**/*.rs
+!/tests/**/*.rs
+!/migrations/**/*.sql
+
+# Fixtures: anonymised test data
+
+
+# Config: examples only; real sources.toml stays local
+!/sources.example.toml
+
+# Deploy / CI
+!/Dockerfile
+!/.dockerignore
+!/compose.yaml
+!/.github/workflows/*.yml
+
+# Re-ignore OS junk inside allowed folders
+.DS_Store
