@@ -30,6 +30,7 @@
 !/.dockerignore
 !/compose.yaml
 !/.github/workflows/*.yml
+!/.github/dependabot.yml
 
 # Re-ignore OS junk inside allowed folders
 .DS_Store
