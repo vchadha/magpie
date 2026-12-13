@@ -1,8 +1,6 @@
-mod cli;
-
 use clap::Parser;
 
-use cli::{Cli, Command};
+use magpie::cli::{Cli, Command};
 
 fn main() -> anyhow::Result<()> {
     let cli = Cli::parse();
