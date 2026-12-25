@@ -1,0 +1,34 @@
+# Copy to sources.toml and edit.
+# Secrets are file names inside secrets_dir, never the secret itself.
+data_dir = "/data"
+secrets_dir = "/run/secrets"
+
+# Optional. Stop archiving and send an alert at this size. Default: 50.
+size_cap_gb = 50
+
+# Optional. Defaults for every source. Shown with their default values.
+[politeness]
+delay_secs = 10
+max_in_flight = 1
+
+[[sources]]
+id = "my-source-1"
+kind = "phrack"
+feed_secret = "my-source-1.feed"
+cookies_secret = "my-source-1.cookies"
+sitemap_url = "https://example.com/sitemap1.xml"
+schedule = "0 6 * * *"
+
+# Optional. Default: images = true.
+[sources.media]
+images = true
+
+[[sources]]
+id = "my-source-2"
+kind = "ghost"
+sitemap_url = "https://example.com/sitemap2.xml"
+schedule = "0 6 * * *"
+
+# Optional. Overrides the global politeness for this source.
+[sources.politeness]
+delay_secs = 30
